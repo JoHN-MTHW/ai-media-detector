@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Backend
+backend/env/
+backend/uploads/
+backend/temp/
+backend/xception.pth
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
